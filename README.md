@@ -16,7 +16,7 @@
 - 📍 **Location** · Kitakyushu, Fukuoka, Japan
 - 🎓 **Experience** · Fourth-year undergraduate student
 - 🏫 **Education** · Kyushu Institute of Technology
-- 📝 **Learning** · Heuristic Optimization
+- 📝 **Learning** · Heuristic Optimization, Haskell, Algorithm & Data Structure
 - 🔬 **Research** · Asteroid Deflection Simulation
 - 💡 **Interests** · Competitive Programming, Planetary Defense, Spaceguard
 
