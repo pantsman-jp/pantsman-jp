@@ -13,7 +13,7 @@
 
 ### Languages:
 
-[![My Langs](https://skillicons.dev/icons?i=py,cpp,haskell,rust,latex&theme=light)](https://skillicons.dev)
+<!-- [![My Langs](https://skillicons.dev/icons?i=py,cpp,haskell,rust,latex&theme=light)](https://skillicons.dev) -->
 
 [![Top Lang](https://github-stats-extended.vercel.app/api/top-langs?username=pantsman-jp&layout=compact&langs_count=6&theme=light_github)](https://github-stats-extended.vercel.app/api/top-langs?username=pantsman-jp&layout=compact&langs_count=6&theme=light_github)
 
